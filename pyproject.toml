@@ -1,0 +1,8 @@
+[project]
+name = "liqdesk"
+version = "0.1.0"
+description = "Read-only liquidation-cascade scanner for Hyperliquid: finds wicks, crowded sides and wallets that buy them. Paper only."
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "numpy>=1.26"]
+[tool.setuptools.packages.find]
+where = ["src"]
